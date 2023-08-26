@@ -4,5 +4,5 @@ Other than a source of music, there are only three requirements to use monkey-hi
 
 The Quick-Start guides will explain all of this for Windows 10 and Windows 11, and for the Raspberry Pi (which probably also applies to other Linux distros / hardware, but I'm not equipped to set it up and try it).
 
-If you're interested in the technical underpinnings, there is some information the [eyecandy wiki](https://github.com/MV10/eyecandy/wiki), which is the library that powers monkey-hi-hat. But at this point, most of the information is here (and in fact, developers interested in eyecandy will also use this wiki to get their system set up right).
+If you're interested in the technical underpinnings, there is some information the [eyecandy wiki](https://github.com/MV10/eyecandy/wiki), which is the library that powers monkey-hi-hat. But at this point, most of the information is here (and in fact, developers interested in eyecandy are directed to this wiki to get their system set up right).
 
