@@ -17,9 +17,11 @@ The _Quick Start_ wiki pages have some mandatory and some optional items. After 
 * On Linux, launch your desktop environment if it isn't already running
 * Open a console window and `cd` to the application directory
 * Execute the `mhh` program
-* You should see a spinning swirly ball thing -- this is the "idle" shader built into the program
+* You should see a spinning swirly ball thing -- this is the "idle" shader built into the program:
 
-Alternately, you could make a desktop shortcut to the mhh application and double-click that to launch it.
+![image](https://github.com/MV10/monkey-hi-hat/assets/794270/780ab053-8ee3-432c-b2e0-9d8f5322627a)
+
+If your program is running full-screen, press the <kbd>Spacebar</kbd> to switch to windowed mode. The program hides the mouse pointer by default, but the graphical output (not the terminal) must have focus for this to work. You can alter the startup mode in the configuration file. Alternately, instead of launching from a console window, you could make a desktop shortcut to the mhh application and double-click that to launch it. (Under Windows, this will also create a console window. Under most Linux X11 desktop implementations, the console window will probably be hidden.)
 
 Now let's verify you can load the visualizer files from Volt's Laboratory. 
 
