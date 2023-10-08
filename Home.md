@@ -1,3 +1,5 @@
+## Introduction
+
 The wiki explains how to use monkey-hi-hat, but also how to set up your system correctly.
 
 Other than a source of music, there are only three requirements to use monkey-hi-hat on Windows: .NET 6.0, the OpenAL drivers, and an audio-loopback driver. However, monkey-hi-hat is designed for interactive control from a remote device, so if you run it full-screen, you may also want ssh remote-terminal support, or the dedicated [monkey-droid](https://github.com/MV10/monkey-droid) GUI (for Windows or Android devices). 
@@ -8,3 +10,25 @@ The Quick-Start guides will explain all of this for Windows 10 and Windows 11, a
 
 If you're interested in the technical underpinnings, there is some information the [eyecandy wiki](https://github.com/MV10/eyecandy/wiki), which is the library that powers monkey-hi-hat. But at this point, most of the information is here (and in fact, developers interested in eyecandy are directed to this wiki to get their system set up right).
 
+## Running for the First Time
+
+The _Quick Start_ wiki pages have some mandatory and some optional items. After you've completed the mandatory basics and you've pointed the configuration at your directory of visualizer content (see the _App Configuration_ wiki topic), you should be able to run the program. The _Commands and Keys_ topic shows you all of the command-line options, but that can be overwhelming at first. Here's a quick step-by-step (which assumes you are also using the visualizer and FX content from Volt's Laboratory):
+
+* On Linux, launch your desktop environment if it isn't already running
+* Open a console window and `cd` to the application directory
+* Execute the `mhh` program
+* You should see a spinning swirly ball thing -- this is the "idle" shader built into the program
+
+Alternately, you could make a desktop shortcut to the mhh application and double-click that to launch it.
+
+Now let's verify you can load the visualizer files from Volt's Laboratory. 
+
+With the idle shader still running:
+
+* Open another console window and `cd` to the application directory again
+* Execute the `mhh` program again -- it will notice the program is already running and show you command help
+* Execute the command-line `mhh --load warp_speed` ... you should see a "flying through space" visualization start
+* Try applying an FX, execute the command-line `mhh --load warp_speed rainbow_borders` for a more colorful version
+* Finally, start some music and try the playlist command: `mhh --playlist variety`
+
+If any of these fail to load, check the console window for error messages. If you have problems, feel free to open an issue and ask for help.
