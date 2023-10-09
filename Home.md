@@ -34,3 +34,11 @@ With the idle shader still running:
 * Finally, start some music and try the playlist command: `mhh --playlist variety`
 
 If any of these fail to load, check the console window for error messages. If you have problems, feel free to open an issue and ask for help.
+
+## Hardware Notes
+
+Generally speaking, I probably won't pay much attention to problems with Intel GPUs, particularly laptop-level integrated GPUs. Simply put, Intel's drivers are so buggy they're nearly worthless. This may be a non-issue, because many of them can't handle OpenGL API level 4.6. Sad but true. My own laptop, a relatively-new and otherwise excellent Dell XPS13, can barely chug through some of the more basic shaders at just 1920 x 1080. 
+
+On the other hand, my "living room" mini-PC, which is mainly where we use this program, has no problem running most of these at full 2K (which my amp then upscales to 4K). That box is a laptop-class Minisforum UM790 Pro, which has an AMD Radeon 780M laptop-class GPU.
+
+In short, NVIDIA and AMD GPUs are strongly recommended. If you're having problems, please update your GPU driver before submitting a bug report.
