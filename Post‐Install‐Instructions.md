@@ -1,10 +1,16 @@
 ## About This Page
 
-This page is for users who have just finished running the installation script. Only the first section about audio configuration is necessary to start using Monkey Hi Hat (and you may already be configured properly if you followed the step-by-step instructions offered during installation).
+This page is for users who have just finished running the installation script. 
+
+Only the first section about audio configuration is necessary to start using Monkey Hi Hat.
+
+You may already be configured properly if you followed the step-by-step instructions offered during installation, but this is still useful information to understand.
 
 ## Audio Loopback Configuration
 
-The script will install the VB-Audio Cable driver, but it has to be configured manually. You usually only have to do this once. (The reasons the installer doesn't do this are complicated and technical and boring, but even if it did do this, there are scenarios where Windows might mess up your configuration again, so ultimately manual configuration needs to be documented no matter what.)
+The script will install the VB-Audio Cable driver, but it has to be configured manually. 
+
+You usually only have to do this once. (The reasons the installer doesn't do this are complicated and technical and boring, but even if it did do this, there are scenarios where Windows might mess up your configuration again, so ultimately manual configuration needs to be documented no matter what.)
 
 First, you need to access the original Windows Sound dialog. Open the Start menu, type _Control Panel_ and press <kbd>Enter</kbd>. If your Control Panel is in the default configuration (grouped by category), click _Hardware and Sound_, then under "Sound" click _Manage audio devices_. If your Control Panel is showing the more rational individual-icon layout, just click _Sound_.
 
