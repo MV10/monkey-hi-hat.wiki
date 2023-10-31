@@ -42,6 +42,8 @@ When this happens, usually you just have to follow the _Recording_ tab instructi
 
 I have seen this on my "living room" setup where the TV as output device is sometimes present (turned on), and other times not present (turned off, such as listening through the AV amp, but the computer is still turned on and also plugged into the amp). When it happens on my living room setup, I find that _Playback through this device_ changes to _Default Playback Device_ and I have to change it back to _LG TV-OLED-77-C1_ (which is the input that the amp uses for audio).
 
+If you have problems with this frequently, the free application [SoundSwitch](https://github.com/Belphemur/SoundSwitch) might be able to fix it for you automatically. (I haven't tried it myself yet, but it looks promising.)
+
 ## Audio Troubleshooting: Use Maximum Volume
 
 Loopback audio means the program sees _everything_ playing on your system -- streaming audio, but also Windows notification sounds and so on. It doesn't know anything about the _source_ of that audio. That means it only sees the _playback_ volume. For best results, use the Windows sound mixer to set your streaming app (such as Spotify) to maximum volume, then use an external control (your AV amplifier) to control the actual audio. The audio signals that the program "sees" will be strongest this way.
