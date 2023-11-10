@@ -4,7 +4,7 @@ This page is for users who have just finished running the installation script.
 
 Only the first section about audio configuration is necessary to start using Monkey Hi Hat.
 
-You may already be configured properly if you followed the step-by-step instructions offered during installation, but this is still useful information to understand.
+You may already be configured properly if you followed the step-by-step instructions offered during installation, but this is still useful information to understand (sometimes Windows Update will mess up your audio configuration).
 
 ## Audio Loopback Configuration
 
