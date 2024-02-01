@@ -4,7 +4,7 @@
 * Do you have problems using the program after installation?
 * Do you have a question or suggestion, or need other assistance?
 
-Please create a Github account and report it to me in the [Issues]() section (or use the `Issues` link at the top of your screen). 
+Please create a Github account and post a new issue with the details (use the `Issues` link at the top of your screen). 
 
 You can also email me at [mcguirev10@gmail.com](mailto:mcguirev10@gmail.com?subject=Help%20with%20Monkey%20Hi%20Hat).
 
