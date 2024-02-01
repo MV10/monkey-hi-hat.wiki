@@ -6,7 +6,7 @@
 
 Please create a Github account and report it to me in the [Issues]() section (or use the `Issues` link at the top of your screen). 
 
-You can also email me at [mcguirev10@gmail.com](mailto://mcguirev10@gmail.com?subject=Help%20%with%20Monkey%20Hi%20Hat).
+You can also email me at [mcguirev10@gmail.com](mailto://mcguirev10@gmail.com?subject=Help%20with%20Monkey%20Hi%20Hat).
 
 ## Installation Issues
 
