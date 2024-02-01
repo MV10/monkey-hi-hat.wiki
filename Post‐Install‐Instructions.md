@@ -13,3 +13,5 @@ I personally like to change the first three options:
 * Change `CloseToStandby` to `true`
 
 Setting those to `true` works well if you use the Monkey Droid remote control application with the TCP relay service to remotely launch the program. This way I can just pick up my phone, open Monkey Droid, choose the living room computer, and click on the playlist. The application launches and a few seconds later the playlist kicks in as it switches to full screen. I don't need to touch a keyboard. (I also control Spotify and my Yamaha amplifier on that machine all from my phone.)
+
+If you didn't tell the installer to use the TCP relay service, just open a command window, change to the application directory, and run two batch files: `WinServiceCreate` and `WinServiceRun` -- by default Monkey Droid should communicate on port 50002 to send commands to the relay service instead of directly to Monkey Hi Hat.
