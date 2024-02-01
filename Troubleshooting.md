@@ -24,6 +24,10 @@ No known issues.
 
 TODO - Discuss resolution limits for lower-performing systems.
 
+## Content Creation Issues
+
+While I can't help anyone learn to program or write shaders, I'm happy to help with issues like system setup, clarifying how the content creation process works, and so on. Shader programming is a potentially very complicated topic and there are many, many resources available across the web.
+
 ## Miscellaneous / FAQ
 
 No known issues.
