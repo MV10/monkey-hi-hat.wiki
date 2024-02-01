@@ -22,13 +22,17 @@ No known issues.
 
 ## Performance Issues
 
+No known issues.
+
 > Intel-based GPUs are _NOT_ supported. Their drivers are historically of very poor quality. If it works for you, great.
 
-TODO - Discuss resolution limits for lower-performing systems.
+If your system can't maintain a smooth frame-rate, consider changing the `RenderResolutionLimit` limit in the configuration file (`mhh.conf`), which you can edit with Notepad or any other text editor. If you used the installer, that file should be in the `C:\Program Files\mhh` directory. Try to pick a standard horizontal resolution like 1920 or 1280.
 
 ## Content Creation Issues
 
-While I can't help anyone learn to program or write shaders, I'm happy to help with issues like system setup, clarifying how the content creation process works, and so on. Shader programming is a potentially very complicated topic and there are many, many resources available across the web.
+No known issues.
+
+While I can't help anyone learn to program or write shaders, I'm happy to help with issues like system setup, clarifying how the content creation process works, and so on. Shader programming is a potentially very complicated topic and there are many, many resources available across the web. The basics are covered [here](https://github.com/MV10/monkey-hi-hat/wiki/05.-Creating-Visualizations) in the wiki, and also in a simple [tutorial](https://mcguirev10.com/2024/01/20/monkey-hi-hat-getting-started-tutorial.html) on my blog.
 
 ## Miscellaneous / FAQ
 
