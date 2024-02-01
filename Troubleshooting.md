@@ -10,6 +10,8 @@ You can also email me at [mcguirev10@gmail.com](mailto:mcguirev10@gmail.com?subj
 
 ## Installation Issues
 
+> When reporting installation issues (including upgrade / uninstall problems), please attach the log file. You can find this in your user account temporary directory, normally `C:\Users\your_username\AppData\Local\Temp` with the filename `install-monkey-hi-hat.log`. This is just a text file so please feel free to review it before sending. It will not contain any sensitive system information.
+
 At this time, I'm not aware of any installation issues. However, as of version 4, the application is relatively simple to install by hand. Details will be available here soon. Meanwhile, use one of the links above to contact me for help.
 
 ## Program Execution Issues
