@@ -1,6 +1,6 @@
 ## About This Page
 
-This page is for users who have just finished running the installer. Prior to version 4.0.0, it was necessary to install audio loopback libraries and a third-party driver, so there were manual steps required after install. However, that requirement has been eliminated, so there isn't currently much here.
+This page is for users who have just finished running the installer. Prior to version 4.0.0, it was necessary to install audio loopback libraries and a third-party driver, so there were manual audio configuration steps required after install. However, that requirement has been eliminated, so there isn't currently much here.
 
 ## Configuration Changes to Consider
 
