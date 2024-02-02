@@ -16,21 +16,21 @@ If you're interested in the technical underpinnings, there is some information i
 
 ## Running for the First Time
 
-The _Quick Start_ wiki pages have some mandatory and some optional items. After you've completed the mandatory basics and you've pointed the configuration at your directory of visualizer content (the installer will do this, but see the _App Configuration_ wiki topic for details), you should be able to run the program. The _Commands and Keys_ topic shows you all of the command-line options, but that can be overwhelming at first. Here's a quick step-by-step for Windows users. This assumes you are also using the visualizer and FX content from Volt's Laboratory, which is installed automatically.
+After installation is finished, you may want to take a look at the [Post Install](https://github.com/MV10/monkey-hi-hat/wiki/Post%E2%80%90Install%E2%80%90Instructions) page, but you should be able to run the program. The _Commands and Keys_ topic shows you all of the command-line options, but that can be overwhelming at first. Here's a quick step-by-step for Windows users. This assumes you are also using the visualizer and FX content from Volt's Laboratory, which the installer will automatically download and configure.
 
-* Launch the program with the _Monkey Hi Hat_ icon on the Desktop or from your Start Menu
-* You should see a spinning swirly ball thing -- this is the "idle" shader built into the program:
+* Launch the program with the _Monkey Hi Hat_ icon from your Start Menu or Desktop
+* You should see a spinning swirly-ball thing -- this is the "idle" shader built into the program:
 
 ![image](https://github.com/MV10/monkey-hi-hat/assets/794270/780ab053-8ee3-432c-b2e0-9d8f5322627a)
 
-If your program is running full-screen, press the <kbd>Spacebar</kbd> to switch to windowed mode. The program hides the mouse pointer by default, but the graphical output (not the terminal) must have focus for this to work. Now let's verify you can load the visualizer files from Volt's Laboratory. 
+If your program is running full-screen, press the <kbd>Spacebar</kbd> to switch to windowed mode. The program hides the mouse pointer by default, but the graphical output (not the terminal) must have focus for this to work. Now let's verify you can load the visualizers that were installed with the program. 
 
 With the idle shader still running:
 
-* Launch a console window with the _Monkey Hi Hat Console_ icon on the Desktop or from your Start Menu
-* The console window automatically starts by displaying the help info (like running `mhh --help`)
-* Execute the command `mhh --load warp_speed` ... you should see a "flying through space" visualization start
-* Try applying an FX, execute the command `mhh --load warp_speed rainbow_borders` for a more colorful version
+* Launch a console window with the _Monkey Hi Hat Console_ icon from your Start Menu or Desktop
+* The console window automatically shows the command-line help; view this any time by running `mhh --help`
+* Execute the command `mhh --load warp_speed` ... you should see a "flying through space" visualizer start
+* Try applying an effect, execute the command `mhh --load warp_speed rainbow_borders` for a more colorful version
 * Finally, start some music and try the playlist command: `mhh --playlist variety`
 
 If any of these fail to load, check the console window for error messages. 
@@ -39,8 +39,8 @@ If you have problems, please open an [issue](https://github.com/MV10/monkey-hi-h
 
 ## Hardware Notes
 
-Generally speaking, I probably won't pay much attention to problems with Intel GPUs, particularly laptop-level integrated GPUs. Simply put, Intel's drivers are so buggy they're nearly worthless. This may be a non-issue, because many of them can't handle the required OpenGL API level 4.5. Sad but true. My own laptop, a relatively-new and otherwise excellent Dell XPS13, can barely chug through some of the more basic shaders at just 1920 x 1080. 
+I won't pay much attention to problems with Intel GPUs, particularly laptop-level integrated GPUs. Simply put, Intel's drivers are so buggy they're nearly worthless. This may be a non-issue, because many of them can't handle the required OpenGL API level 4.5. Sad but true. My own laptop, a relatively-new and otherwise excellent Dell XPS13, can barely chug through some of the more basic shaders at just 1920 x 1080. 
 
-On the other hand, my "living room" mini-PC, which is mainly where we use this program, has no problem running most of these at full 2K (which my amp then upscales to 4K). That machine is a Minisforum UM790 Pro, which has an AMD Radeon 780M laptop-class GPU.
+On the other hand, my "living room" mini-PC, which is mainly where we use this program, has no problem running most of these at full 2K (which my amplifier then upscales to 4K). That machine is a Minisforum UM790 Pro, which has an excellent AMD Radeon 780M laptop-class GPU.
 
-In short, NVIDIA and AMD GPUs are strongly recommended. If you're having problems, please update your GPU driver before submitting a bug report.
+In short, NVIDIA and AMD GPUs are strongly recommended. If you're having problems, please update your GPU driver before submitting a bug report, especially if the problem is specific to one or a few of the visualizers.
