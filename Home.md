@@ -4,15 +4,9 @@ The wiki explains how to use monkey-hi-hat, but also how to set up your system c
 
 As of version 4.0.0, the install program should handle _all_ major setup requirements. All you need to do is provide the music! 
 
-After installation, you may want to glance at the [Post-Installation](https://github.com/MV10/monkey-hi-hat/wiki/Post%E2%80%90Install%E2%80%90Instructions) wiki notes.
+After installation, you may want to glance at the [Post-Installation](https://github.com/MV10/monkey-hi-hat/wiki/Post%E2%80%90Install%E2%80%90Instructions) wiki notes. Even though the installer should get you running, Monkey Hi Hat is designed for interactive control from a remote device. The repository's readme has links and details.
 
-Even though the installer should get you running, Monkey Hi Hat is designed for interactive control from a remote device, so if you run it full-screen, you may also want to use the dedicated [Monkey Droid](https://github.com/MV10/monkey-droid) GUI for Windows or Android devices. More advanced users can also use SSH terminal commands to control the device running the program.
-
-64-bit Linux support is in testing. Currently Linux isn't supported, but Linux builds do run, I just haven't finished figuring out all the audio-related details. The earliest version supported the 32-bit Raspberry Pi 4B (including audio support), but the Broadcom GPU doesn't have enough throughput, and later versions needed newer OpenGL versions than the Pi supports.
-
-The Quick-Start guides will explain all of this for Windows 10 and Windows 11. The Linux Quick-Start was focused on the obsolete Raspberry Pi support, so that content has been moved to the [Archived Content](https://github.com/MV10/monkey-hi-hat/wiki/12.-Changelog#archived-content) section of the Changelog wiki page.
-
-If you're interested in the technical underpinnings, there is some information in the [eyecandy wiki](https://github.com/MV10/eyecandy/wiki), which is the library that powers Monkey Hi Hat. But at this point, most of the information is here (and in fact, developers interested in eyecandy are directed to this wiki for various aspects of setup and usage).
+If you're interested in the technical underpinnings, there is some information in the [eyecandy wiki](https://github.com/MV10/eyecandy/wiki), which is the library that powers Monkey Hi Hat, and various articles on my [blog](https://mcguirev10.com/). But at this point, most of the information is here (and in fact, developers interested in eyecandy are directed to this documentation for various aspects of setup and usage).
 
 ## Running for the First Time
 
