@@ -10,7 +10,7 @@ If you're interested in the technical underpinnings, there is some information i
 
 ## Running for the First Time
 
-After installation is finished, you may want to take a look at the [Post-Installation](https://github.com/MV10/monkey-hi-hat/wiki/Post%E2%80%90Install%E2%80%90Instructions) notes, but you should be able to run the program. The _Commands and Keys_ topic shows you all of the command-line options, but that can be overwhelming at first. Here's a quick step-by-step for Windows users. This assumes you are also using the visualizer and FX content from Volt's Laboratory, which the installer will automatically download and configure.
+The _Commands and Keys_ documentation shows you all of the command-line options, but that can be overwhelming at first. Here's a quick step-by-step for Windows users (Linux is not officially supported yet). This assumes you are also using the visualizer and FX content from Volt's Laboratory, which the installer will automatically download and configure.
 
 * Launch the program with the _Monkey Hi Hat_ icon from your Start Menu or Desktop
 * You should see a spinning swirly-ball thing -- this is the "idle" shader built into the program:
