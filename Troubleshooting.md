@@ -26,7 +26,7 @@ No known issues.
 
 > Intel-based GPUs are _NOT_ supported. Their drivers are historically of very poor quality. If it works for you, great.
 
-If your system can't maintain a smooth frame-rate, consider changing the `RenderResolutionLimit` limit in the configuration file (`mhh.conf`), which you can edit with Notepad or any other text editor. If you used the installer, that file should be in the `C:\Program Files\mhh` directory. Try to pick a standard horizontal resolution like 1920 or 1280.
+If your system can't maintain a smooth frame-rate, consider changing the `RenderResolutionLimit` limit in the configuration file (`mhh.conf`), which you can edit with Notepad or any other text editor. If you used the installer, that file should be in the `C:\Program Files\mhh` directory. Try to pick a standard horizontal resolution like 1920 or 1280. This works very well, my living room miniPC is set for 2K output and my amplifier upscales to 4K (and if there were quality issues it would be _very_ apparent on a 77" television).
 
 ## Content Creation Issues
 
