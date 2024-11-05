@@ -14,7 +14,7 @@ No known issues.
 
 > When reporting installation issues (including upgrade / uninstall problems), please attach the log file. You can find this in your user account temporary directory, normally `C:\Users\your_username\AppData\Local\Temp` with the filename `install-monkey-hi-hat.log`. This is just a text file so please feel free to review it before sending. It will not contain any sensitive system information.
 
-If the installer fails for some reason, as of version 4 the application is simple to install by hand -- details are in the [Quick Start](https://github.com/MV10/monkey-hi-hat/wiki/01.-Windows-Quick%E2%80%90Start) section of the wiki. Even if that works for you, please open an issue so I can investigate whatever problem you encountered.
+If the installer fails for some reason, the application is simple to install by hand. Details are in the [Quick Start](https://github.com/MV10/monkey-hi-hat/wiki/01.-Windows-Quick%E2%80%90Start) section of the wiki. Even if that works for you, please open an issue so I can investigate whatever problem you encountered.
 
 ## Program Execution Issues
 
