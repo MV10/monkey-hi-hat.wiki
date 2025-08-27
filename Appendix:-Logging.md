@@ -6,14 +6,16 @@ Generally a user will not need to care much about logging. It is most useful for
 
 ## Levels
 
-In programming terminology, there are standard "log levels" that filter how much detail is stored. By default, Monkey Hi Hat is configured for `Warning` or "higher", which means `Error` and `Critical` are also logged. MHH uses the Microsoft standard terms, which are, in order of most-detailed to least-detailed:
+In programming terminology, there are standard "log levels" that filter how much detail is stored. By default, Monkey Hi Hat is configured for `Warning` or "higher", which means `Error` and `Critical` are also logged. MHH uses the Microsoft standard terms, but slightly different terms are used by another logging system (Serilog). Console output is prefixed by a three-letter indicator such as `DBG` for debug-level messages.
 
-* Trace
-* Debug
-* Information
-* Warning
-* Error
-* Critical
+The levels are, in order of most-detailed to least-detailed:
+
+* Trace (console: VRB, aka Verbose)
+* Debug (console: DBG)
+* Information (console: INF)
+* Warning (console: WAR)
+* Error (console: ERR)
+* Critical (console: FTL, aka Fatal)
 
 The level can also be set to `None` to suppress all logging.
 
