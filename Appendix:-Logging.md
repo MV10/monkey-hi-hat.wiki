@@ -20,6 +20,10 @@ The levels are, in order of most-detailed to least-detailed:
 | `Critical` | `FTL` _aka fatal_ |
 | `None` | _suppress all logging_ |
 
+Just a few seconds of start-up verbose logging looks something like this:
+
+<img width="800" height="294" alt="image" src="https://github.com/user-attachments/assets/693d22c0-c548-43ef-8430-e11cd753218c" />
+
 ## Categories
 
 A log "category" identifies where a logged message comes from. Monkey Hi Hat outputs to many categories, as do a couple of the other libraries it uses. Log data can be "requested" by category. This helps you or a developer focus on areas of interest without distracting noise from other parts of the system. For example, the _Eyecandy_ library that turns audio into data can be extremely noisy, so it is almost completely suppressed by default. The categories are also somewhat hierarchical. The _CommandLineSwitchPipe_ library is very simple, so it has a single category. But _Eyecandy_ has many, such as `Eyecandy.Shader` and `Eyecandy.OpenGL`. The following is a list of all currently-available log categories:
