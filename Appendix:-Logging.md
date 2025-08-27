@@ -22,7 +22,7 @@ The levels are, in order of most-detailed to least-detailed:
 
 ## Categories
 
-A log "category" identifies where a logged message comes from. Monkey Hi Hat outputs to many categories, as do a couple of the other libraries it uses. Log data can be "requested" by category. This helps you or a developer focus on areas of interest without distracting noise from other parts of the system. For example, the _Eyecandy_ library that turns audio into data can be extremely noisy, so it is completely suppressed by default. The categories are also somewhat hierarchical. The _CommandLineSwitchPipe_ library is very simple, so it has a single category. But _Eyecandy_ has many, such as `Eyecandy.Shader` and `Eyecandy.OpenGL`. The following is a list of all currently-available log categories:
+A log "category" identifies where a logged message comes from. Monkey Hi Hat outputs to many categories, as do a couple of the other libraries it uses. Log data can be "requested" by category. This helps you or a developer focus on areas of interest without distracting noise from other parts of the system. For example, the _Eyecandy_ library that turns audio into data can be extremely noisy, so it is almost completely suppressed by default. The categories are also somewhat hierarchical. The _CommandLineSwitchPipe_ library is very simple, so it has a single category. But _Eyecandy_ has many, such as `Eyecandy.Shader` and `Eyecandy.OpenGL`. The following is a list of all currently-available log categories:
 
 * CommandLineSwitchPipe
 * Eyecandy
@@ -60,15 +60,17 @@ A log "category" identifies where a logged message comes from. Monkey Hi Hat out
   * VertexIntegerArray
   * VertexQuad
 
+Some of these output very little, such as "Constructor" when they're created, but not much more (especially if they're very high-performance, such as part of rendering that can happen thousands of times per second). Others are very noisy, such as the `Eyecandy.Shader` category, which is constantly busy in a program such as this. Finally, particularly at Trace and Debug levels of output, some may appear random, based on logging that was needed to troubleshoot a specific issue.
+
 ## Configuration
 
 Several settings in `mhh.conf` control logging. The location of the log file is the `LogPath` setting in the `[windows]` section. If it is blank the log is written to the application directory.
 
 The level is controlled by the `LogLevel` setting and is `Warning` by default. Any value from the Levels section above can be used.
 
-Which categories actually produce log entries is controlled by the `LogCategories` setting, which is `MHH` by default. This is a comma-separated list, so if you also wanted to see OpenGL errors logged by _Eyecandy_ you could change it to `LogCategories=MHH, Eyecandy.OpenGL`.
+Which categories actually produce log entries is controlled by the `LogCategories` setting. This is a comma-separated list. The default is to showMonkey Hi Hat errors as well as OpenGL errors logged by _Eyecandy_ so the default setting is `LogCategories=MHH, Eyecandy.OpenGL`. (Even though Monkey Hi Hat also contains a lot of OpenGL code, the OpenGL error-logging facility is "wired up" inside _Eyecandy_ before MHH is even initialized.)
 
-Because this filters on the start of the category names, partial matches work. For example, to troubleshoot the audio capture capabilities of the _Eyecandy_ library, you could specify `LogCategories=Eyecandy.AudioCapture` and you'd see output from all of these related features:
+Because the filter tests the beginning of category names, partial matches work. For example, to troubleshoot the audio capture capabilities of the _Eyecandy_ library, you could specify `LogCategories=Eyecandy.AudioCapture` and you'd see output from all of these related features:
 
 * Eyecandy
   * AudioCaptureBase
@@ -76,4 +78,4 @@ Because this filters on the start of the category names, partial matches work. F
   * AudioCaptureSyntheticData
   * AudioCaptureWASAPI
 
-Other _Eyecandy_ output such as AudioTexture would remain suppressed.
+Other _Eyecandy_ output such as `EyeCandy.AudioTexture` would remain suppressed.
