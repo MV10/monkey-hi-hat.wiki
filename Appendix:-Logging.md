@@ -10,14 +10,15 @@ In programming terminology, there are standard "log levels" that filter how much
 
 The levels are, in order of most-detailed to least-detailed:
 
-* Trace (console: VRB, aka Verbose)
-* Debug (console: DBG)
-* Information (console: INF)
-* Warning (console: WAR)
-* Error (console: ERR)
-* Critical (console: FTL, aka Fatal)
-
-The level can also be set to `None` to suppress all logging.
+| `LogLevel` | Console Prefix |
+|---|---|
+| `Trace` | `VRB` (verbose) |
+| `Debug` | `DBG` |
+| `Information` | `INF` |
+| `Warning` | `WRN` |
+| `Error` | `ERR` |
+| `Critical` | `FTL` (fatal) |
+| `None` | (suppress all) |
 
 ## Categories
 
