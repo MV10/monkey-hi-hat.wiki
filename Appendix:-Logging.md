@@ -10,15 +10,15 @@ In programming terminology, there are standard "log levels" that filter how much
 
 The levels are, in order of most-detailed to least-detailed:
 
-| `LogLevel` | Console Prefix |
+| Log Level | Console Prefix |
 |---|---|
-| `Trace` | `VRB` (verbose) |
+| `Trace` | `VRB` _aka verbose_ |
 | `Debug` | `DBG` |
 | `Information` | `INF` |
 | `Warning` | `WRN` |
 | `Error` | `ERR` |
-| `Critical` | `FTL` (fatal) |
-| `None` | (suppress all) |
+| `Critical` | `FTL` _aka fatal_ |
+| `None` | _suppress all logging_ |
 
 ## Categories
 
