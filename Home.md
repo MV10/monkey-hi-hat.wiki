@@ -6,6 +6,8 @@ As of version 4.0.0, the install program should handle _all_ major setup require
 
 After installation, you may want to glance at the [Post-Installation](https://github.com/MV10/monkey-hi-hat/wiki/Post%E2%80%90Install%E2%80%90Instructions) wiki notes. Even though the installer should get you running, Monkey Hi Hat is designed for interactive control from a remote device. The repository's readme has links and details.
 
+After getting familiar with the program running locally, DJ / VJ users may want to refer to specific configuration options for putting on more complex shows described on the [DJ and VJ Notes](https://github.com/MV10/monkey-hi-hat/wiki/DJ-and-VJ-Notes) wiki page.
+
 If you're interested in the technical underpinnings, there is some information in the [eyecandy wiki](https://github.com/MV10/eyecandy/wiki), which is the library that powers Monkey Hi Hat, and various articles on my [blog](https://mcguirev10.com/). But at this point, most of the information is here (and in fact, developers interested in eyecandy are directed to this documentation for various aspects of setup and usage).
 
 ## Running for the First Time
