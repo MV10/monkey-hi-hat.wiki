@@ -37,9 +37,16 @@ LoopbackApi=WindowsInternal
 CaptureDeviceName=Microphone (Realtek(R) Audio)
 ```
 
+## Spout Support
+Spout output to other applications on the same PC is easy to enable. The Spout name is always "Monkey Hi Hat". Simply change the `SpoutSender` setting in your configuration file to true:
+
+```
+[windows]
+SpoutSender=true
+```
+
+Spout input from other senders is planned but not currently available. (Visualizers and FX will be able to receive these as shader `sampler2D` uniforms.)
+
 ## Coming Soon: NDI Support
 Work is in progress to support NDI as both output and input sources.
-
-## Coming Soon: Spout Support
-Work is in progress to support Spout as both output and input sources.
 
