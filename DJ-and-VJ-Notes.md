@@ -62,7 +62,7 @@ NDIGroupList=studio,monitor
 The first time you run with NDI sending activated, Windows Firewall may prompt you to allow network access. Click Ok and you will not be prompted again.
 
 
-## Future: Spout / NDI Receive Mode
+## Spout / NDI Receive Modes
 
 Spout and NDI receiving from other senders is planned for a future release. 
 
