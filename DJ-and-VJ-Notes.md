@@ -40,7 +40,7 @@ CaptureDeviceName=Microphone (Realtek(R) Audio)
 ```
 
 
-## Spout Frame Output Support
+## Spout Output Support
 Spout output to other applications on the same PC is easy to enable. The Spout name is always _Monkey Hi Hat_. Simply change the `SpoutSender` setting in your configuration file to true:
 
 ```
@@ -49,8 +49,8 @@ SpoutSender=true
 ```
 
 
-## NDI Frame Output Support
-NDI output to other NDI devices locally and on the LAN is easy to enable. There is an `[ndi]` section in the config file. Change the `NDISender` setting to true, and if desired, specify an NDIDeviceName, otherwise the name _Monkey Hi Hat_ will be used. You can also specify a comma-delimited NDIGroupList.
+## NDI Output Support
+NDI output to other NDI devices locally and on the LAN is easy to enable. There is an `[ndi]` section in the config file. Change the `NDISender` setting to true, and if desired, specify an `NDIDeviceName`, otherwise the name _Monkey Hi Hat_ will be used. You can also specify a comma-delimited `NDIGroupList` to limit where this output is visible.
 
 ```
 [ndi]
@@ -59,10 +59,10 @@ NDIDeviceName=DJ Baby Anne Studio Viz Box
 NDIGroupList=studio,monitor
 ```
 
-The first time you run with sending activated, Windows Firewall will prompt you to allow network access. Click Ok and you will not be prompted again.
+The first time you run with NDI sending activated, Windows Firewall may prompt you to allow network access. Click Ok and you will not be prompted again.
 
 
-## Future Availability: Receive Mode
+## Future Availability: Spout / NDI Receive Mode
 
 Spout and NDI receiving from other senders is planned but not currently available. 
 
