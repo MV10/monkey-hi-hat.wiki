@@ -29,7 +29,9 @@ Default devices:
   Capture:  Microphone (Realtek(R) Audio)
 ```
 
-Notice the `Microphone` capture device is marked `(Active)`. To respond to audio from that, modify the `CaptureDeviceName` setting in your configuration file (typically `mhh.conf` in the application directory):
+Notice the `Microphone` capture device is marked `(Active)`. To respond to audio from that, modify the `CaptureDeviceName` setting in your configuration file (typically `mhh.conf` in the application directory).
+
+> The device name must match _exactly_ or it will not be found.
 
 ```
 [windows]
