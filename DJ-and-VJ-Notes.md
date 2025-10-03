@@ -1,5 +1,5 @@
-## New Content
-Note this page is a work-in-progress relating to mostly unreleased changes (coming soon).
+## New for Version 5.0.0
+The features described on this page apply to version 5.0.0 and later.
 
 ## Line-Level Audio
 Rather than relying on playback (and volume level), as is normally done for at-home use, the program supports any audio capture source on the computer -- the line-in or microphone jack, for example. When properly configured, the input does not have to be "audible" on the PC. Under the windows sound API (WASAPI), a device will not be "known" until it is actually used. After that it will be remembered even if it is not connected, so for this to work you should plug something into line-in at least once.
