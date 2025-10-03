@@ -62,8 +62,8 @@ NDIGroupList=studio,monitor
 The first time you run with NDI sending activated, Windows Firewall may prompt you to allow network access. Click Ok and you will not be prompted again.
 
 
-## Future Availability: Spout / NDI Receive Mode
+## Future: Spout / NDI Receive Mode
 
-Spout and NDI receiving from other senders is planned but not currently available. 
+Spout and NDI receiving from other senders is planned for a future release. 
 
 Visualizers and FX will be able to receive these as shader `sampler2D` uniforms.
