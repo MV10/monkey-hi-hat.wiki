@@ -41,7 +41,7 @@ CaptureDeviceName=Microphone (Realtek(R) Audio)
 
 
 ## Spout Frame Output Support
-Spout output to other applications on the same PC is easy to enable. The Spout name is always "Monkey Hi Hat". Simply change the `SpoutSender` setting in your configuration file to true:
+Spout output to other applications on the same PC is easy to enable. The Spout name is always _Monkey Hi Hat_. Simply change the `SpoutSender` setting in your configuration file to true:
 
 ```
 [windows]
@@ -50,7 +50,7 @@ SpoutSender=true
 
 
 ## NDI Frame Output Support
-NDI output to other NDI devices locally and on the LAN is easy to enable. There is an `[ndi]` section in the config file. Change the `NDISender` setting to true, and if desired, specify an NDIDeviceName, otherwise the name "Monkey Hi Hat" will be used. You can also specify a comma-delimited NDIGroupList.
+NDI output to other NDI devices locally and on the LAN is easy to enable. There is an `[ndi]` section in the config file. Change the `NDISender` setting to true, and if desired, specify an NDIDeviceName, otherwise the name _Monkey Hi Hat_ will be used. You can also specify a comma-delimited NDIGroupList.
 
 ```
 [ndi]
