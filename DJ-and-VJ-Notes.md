@@ -62,6 +62,13 @@ NDIGroupList=studio,monitor
 The first time you run with NDI sending activated, Windows Firewall may prompt you to allow network access. Click Ok and you will not be prompted again.
 
 
+## Troubleshooting Received Images
+
+If the received images are blank, dim, or darkly discolored, check the final output shader (either the visualization's final pass, or the post-processing FX's final pass). The output color's alpha channel should always be 1.0. Because Monkey Hi Hat and Shadertoy don't care about the alpha channel, sometimes it is set to zero, or calculated to some interim value as a side-effect. Some Spout and NDI clients render in a way that alpha is blended with a black background.
+
+If you see this problem with a visualizer or FX that shipped with Monkey Hi Hat, please open an Issue to report it in the [Volt's Laboratory](https://github.com/MV10/volts-laboratory/issues) repository where MHH shaders are kept and I will fix it.
+
+
 ## Spout / NDI Receive Modes
 
 Spout and NDI receiving from other senders is planned for a future release. 
