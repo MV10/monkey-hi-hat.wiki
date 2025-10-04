@@ -34,6 +34,12 @@ No known issues.
 
 While I can't help anyone learn to program or write shaders, I'm happy to help with issues like system setup, clarifying how the content creation process works, and so on. Shader programming is a potentially very complicated topic and there are many, many resources available across the web. The basics are covered across several topics in the wiki, and also in a simple step-by-step [tutorial](https://mcguirev10.com/2024/01/20/monkey-hi-hat-getting-started-tutorial.html) on my blog.
 
+## Sharing Issues (Spout / NDI)
+
+#### _Received texture is blank or dimmed_
+
+Check the fragment shader, the final output color's alpha channel must be 1.0. Since alpha isn't important in Monkey Hi Hat or Shadertoy, sometimes shaders migrated from Shadertoy disregard the alpha channel or even explicitly set it to zero.
+
 ## Miscellaneous / FAQ
 
 No known issues.
