@@ -4,11 +4,7 @@ The features described on this page apply to version 5.0.0 and later.
 ## Line-Level Audio
 Rather than relying on playback (and volume level), as is normally done for at-home use, the program supports any audio capture source on the computer -- the line-in or microphone jack, for example. When properly configured, the input does not have to be "audible" on the PC. Under the windows sound API (WASAPI), a device will not be "known" until it is actually used. After that it will be remembered even if it is not connected, so for this to work you should plug something into line-in at least once.
 
-You will need to know the "Friendly Name" of the device, which goes into the configuration file as the `CaptureDeviceName` in the `[windows]` section.
-
-A utility is available to list all of the sources. The program uses a library called eyecandy for audio-processing. That repository's [Releases](https://github.com/MV10/eyecandy/releases) page has two files available, `demo.exe` and `demo.dll`. Download those and copy them to the install directory, which is normally `C:\Program Files\mhh`.
-
-Open a terminal window (type `cmd` into the Start Menu), go to the program directory (type `cd \program files\mhh`), and run `demo info`. You will see output similar to this:
+You will need to know the "Friendly Name" of the device, which goes into the configuration file as the `CaptureDeviceName` in the `[windows]` section. Run MHH with the `--devices` command. You will see output similar to this:
 
 ```
 WASAPI Device Information (excluding "Not Present" devices)
