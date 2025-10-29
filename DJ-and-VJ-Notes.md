@@ -36,7 +36,7 @@ CaptureDeviceName=Microphone (Realtek(R) Audio)
 ```
 
 
-## Spout Output Support
+## Spout Support
 Spout output to other applications on the same PC is easy to enable. The Spout name is always _Monkey Hi Hat_. Simply change the `SpoutSender` setting in your configuration file to true:
 
 ```
@@ -44,8 +44,18 @@ Spout output to other applications on the same PC is easy to enable. The Spout n
 SpoutSender=true
 ```
 
+Spout input is supported, but you will need to write visualizer or FX shaders to support it. The test shader [`streaming.conf`](https://github.com/MV10/monkey-hi-hat/blob/master/testcontent/streaming.conf) has comments that explain all the necessary visualizer / FX settings. In the config file, you must provide the sender name and an optional flag indicating if the image needs to be vertically flipped (normally it does, and this defaults to true if omitted):
 
-## NDI Output Support
+```
+[windows]
+SpoutReceiveFrom= sending_program_name
+SpoutReceiveInvert= true
+```
+
+A placeholder image is shown until the sender is available. If the sending program stops or becomes unreachable, the last image it sent is preserved as long as the shader is running.
+
+
+## NDI Support
 NDI output to other NDI devices locally and on the LAN is easy to enable. There is an `[ndi]` section in the config file. Change the `NDISender` setting to true, and if desired, specify an `NDIDeviceName`, otherwise the name _Monkey Hi Hat_ will be used. You can also specify a comma-delimited `NDIGroupList` to limit where this output is visible.
 
 ```
@@ -57,6 +67,16 @@ NDIGroupList=studio,monitor
 
 The first time you run with NDI sending activated, Windows Firewall may prompt you to allow network access. Click Ok and you will not be prompted again.
 
+NDI input is supported, but you will need to write visualizer or FX shaders to support it. The test shader [`streaming.conf`](https://github.com/MV10/monkey-hi-hat/blob/master/testcontent/streaming.conf) has comments that explain all the necessary visualizer / FX settings. In the config file, you must provide the machine and sender name in the format shown below, and an optional flag indicating if the image needs to be vertically flipped (normally it does, and this defaults to true if omitted):
+
+```
+[windows]
+NDIReceiveFrom= MACHINE_NAME (SENDER NAME)
+NDIRecieveInvert= true
+```
+
+A placeholder image is shown until the sender is available. If the sending program stops or becomes unreachable, the last image it sent is preserved as long as the shader is running.
+
 
 ## Troubleshooting Received Images
 
@@ -65,8 +85,14 @@ If the received images are blank, dim, or darkly discolored, check the final out
 I try to ensure it doesn't happen in the installed shaders (when Spout and NDI support was added, I had to fix more than 30 shaders). If you see this problem with a visualizer or FX that shipped with Monkey Hi Hat, please open an Issue to report it in the [Volt's Laboratory](https://github.com/MV10/volts-laboratory/issues) repository where MHH shaders are kept and I will fix it.
 
 
-## Spout / NDI Receive Modes
+## Spout / NDI Commands
 
-Spout and NDI receiving from other senders is planned for a future release. 
+Several commands are available for controlling streaming content:
 
-Visualizers and FX will be able to receive these as shader `sampler2D` uniforms.
+  * `--streaming status`
+  * `--streaming send spout|ndi "sender name" ["spout_group_list"]`
+  * `--streaming receive spout "sender name"`
+  * `--streaming receive ndi "machine (sender name)"`
+  * `--streaming stop send|receive`
+
+Note that you may only receive from a single source at any time.
