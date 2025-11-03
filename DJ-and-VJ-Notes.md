@@ -48,24 +48,19 @@ You will need to know the "Friendly Name" of the device, which goes into the con
 OpenAL Device Information
 ---------------------------------------------------------------
 
-
 Context devices:
   OpenAL Soft
-
 
 Default context device:
   OpenAL Soft
   Using: "OpenAL Soft"
 
-
 Playback devices:
   TU104 HD Audio Controller Digital Stereo (HDMI 2)
-
 
 Capture devices:
   Starship/Matisse HD Audio Controller Analog Stereo
   Monitor of TU104 HD Audio Controller Digital Stereo (HDMI 2)
-
 
 Default  devices:
   Playback: TU104 HD Audio Controller Digital Stereo (HDMI 2)
