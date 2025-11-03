@@ -89,7 +89,7 @@ OSI another popular cross-platform format which is similar to NDI. We are evalua
 
 
 ## Spout Support
-Spout output to other applications on the same PC is easy to enable. The Spout name is always _Monkey Hi Hat_. Simply change the `SpoutSender` setting in your configuration file to true:
+Spout is only available for Windows machines. Enabling Spout output to other applications on the same PC is easy. The Spout name is always _Monkey Hi Hat_. Simply change the `SpoutSender` setting in your configuration file to true:
 
 ```
 [windows]
