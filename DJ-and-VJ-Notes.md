@@ -1,11 +1,14 @@
 ## New for Version 5.0.0
+
 The features described on this page apply to version 5.0.0 and later.
 
 
 ## Line-Level Audio
+
 Rather than relying on playback (and system volume level), as is normally done for at-home use, the program supports any audio capture source on the computer -- the line-in or microphone jack, for example. When properly configured, the input does not have to be "audible" on the PC.
 
 #### Windows Line-Level Audio
+
 Under the windows sound API (WASAPI), a device will not be "known" until it is actually used. After that it will be remembered even if it is not connected, so for this to work you should plug something which generates output into line-in or mic-in at least once.
 
 You will need to know the "Friendly Name" of the device, which goes into the configuration file as the `CaptureDeviceName` in the `[windows]` section. Run MHH with the `--devices` command. You will see output similar to this:
@@ -40,6 +43,7 @@ CaptureDeviceName=Microphone (Realtek(R) Audio)
 ```
 
 #### Linux Line-Level Audio
+
 Most modern Linux systems are using PipeWire, and that's all I have tested on and will be able to support. In the past I also ran this with Pulse Audio, and it worked, although I had to manually configure a default capture device. PipeWire seems to do a much better job of "noticing" things plugged into line-in or mic-in and temporarily making them the default. You can, of course, use other programs to change the configuration. Under Linux, the capture devices will have their own volume level.
 
 You will need to know the "Friendly Name" of the device, which goes into the configuration file as the `CaptureDeviceName` in the `[linux]` section. The config also allows you to specify a `OpenALContextDeviceName`, but normally you will leave this blank to use the `OpenAL Soft` default. Run MHH with the `--devices` command. You will see output similar to this:
@@ -81,14 +85,16 @@ CaptureDeviceName=Monitor of TU104 HD Audio Controller Digital Stereo (HDMI 2)
 
 
 ## Streaming Images
+
 Spout and NDI are two popular protocols for sharing realtime image data between applications. Spout is Windows-only and runs on the local PC, whereas NDI is cross-platform, it can run over networks, dedicated hardware is available, and it can integrate with professional-grade mixing and broadcast systems.
 
 You can only use one of the streaming systems at a time. You can send or receive, but not both. Sending is as easy as turning it on. Receiving will require writing custom shaders to use the received images. Audio is not supported.
 
-OSI another popular cross-platform format which is similar to NDI. We are evaluating adding support.
+OSI is another popular cross-platform send/receive protocol which is similar to NDI. We are evaluating adding support.
 
 
 ## Spout Support
+
 Spout is a Windows-only protocol (it uses Microsoft's DirectX graphics API). Enabling Spout output to other applications on the same PC is easy. The Spout name is always _Monkey Hi Hat_. Simply change the `SpoutSender` setting in your configuration file to true:
 
 ```
@@ -108,7 +114,8 @@ A placeholder image is shown until the sender is available. If the sending progr
 
 
 ## NDI Support
-NDI output to other NDI devices locally and on the LAN is easy to enable. There is an `[ndi]` section in the config file. Change the `NDISender` setting to true, and if desired, specify an `NDIDeviceName`, otherwise the name _Monkey Hi Hat_ will be used. You can also specify a comma-delimited `NDIGroupList` to limit where this output is visible.
+
+NDI is a cross-platform protocol. Enabling NDI output to other NDI devices locally and on the LAN is easy. There is an `[ndi]` section in the config file. Change the `NDISender` setting to true, and if desired, specify an `NDIDeviceName`, otherwise the name _Monkey Hi Hat_ will be used. You can also specify a comma-delimited `NDIGroupList` to limit where this output is visible.
 
 ```
 [ndi]
@@ -117,7 +124,7 @@ NDIDeviceName=DJ Baby Anne Studio Viz Box
 NDIGroupList=studio,monitor
 ```
 
-The first time you run with NDI sending activated, Windows Firewall may prompt you to allow network access. Click Ok and you will not be prompted again.
+The first time you run in send mode on Windows, the Windows Firewall may prompt you to allow network access. Click Ok and you will not be prompted again.
 
 NDI input is supported, but you will need to write visualizer or FX shaders to support it. The test shader [`streaming.conf`](https://github.com/MV10/monkey-hi-hat/blob/master/testcontent/streaming.conf) has comments that explain all the necessary visualizer / FX settings. In the config file, you must provide the machine and sender name in the format shown below, and an optional flag indicating if the image needs to be vertically flipped (normally it does, and this defaults to true if omitted):
 
