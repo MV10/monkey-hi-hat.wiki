@@ -81,9 +81,9 @@ CaptureDeviceName=Monitor of TU104 HD Audio Controller Digital Stereo (HDMI 2)
 
 
 ## Streaming Images
-Spout and NDI are two popular formats for sharing image data between applications. Spout is Windows-only and runs on the local PC, whereas NDI is cross-platform, it can run over networks, dedicated hardware is available, it can integrate with professional-grade mixing and broadcast systems, and so on.
+Spout and NDI are two popular protocols for sharing realtime image data between applications. Spout is Windows-only and runs on the local PC, whereas NDI is cross-platform, it can run over networks, dedicated hardware is available, and it can integrate with professional-grade mixing and broadcast systems.
 
-You can only use one of the streaming systems at a time. You can send or receive, but not both. Sending is as easy as turning it on. Receiving will require writing custom shaders to use the received images.
+You can only use one of the streaming systems at a time. You can send or receive, but not both. Sending is as easy as turning it on. Receiving will require writing custom shaders to use the received images. Audio is not supported.
 
 OSI another popular cross-platform format which is similar to NDI. We are evaluating adding support.
 
