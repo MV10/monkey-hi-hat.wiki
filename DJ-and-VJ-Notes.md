@@ -1,10 +1,12 @@
 ## New for Version 5.0.0
 The features described on this page apply to version 5.0.0 and later.
 
-Currently support for these features is limited to Windows users only, but Linux support is coming soon.
 
 ## Line-Level Audio
-Rather than relying on playback (and volume level), as is normally done for at-home use, the program supports any audio capture source on the computer -- the line-in or microphone jack, for example. When properly configured, the input does not have to be "audible" on the PC. Under the windows sound API (WASAPI), a device will not be "known" until it is actually used. After that it will be remembered even if it is not connected, so for this to work you should plug something into line-in at least once.
+Rather than relying on playback (and system volume level), as is normally done for at-home use, the program supports any audio capture source on the computer -- the line-in or microphone jack, for example. When properly configured, the input does not have to be "audible" on the PC.
+
+#### Windows Line-Level Audio
+Under the windows sound API (WASAPI), a device will not be "known" until it is actually used. After that it will be remembered even if it is not connected, so for this to work you should plug something which generates output into line-in or mic-in at least once.
 
 You will need to know the "Friendly Name" of the device, which goes into the configuration file as the `CaptureDeviceName` in the `[windows]` section. Run MHH with the `--devices` command. You will see output similar to this:
 
@@ -35,6 +37,51 @@ Notice the `Microphone` capture device is marked `(Active)`. To respond to audio
 [windows]
 LoopbackApi=WindowsInternal
 CaptureDeviceName=Microphone (Realtek(R) Audio)
+```
+
+#### Linux Line-Level Audio
+Most modern Linux systems are using PipeWire, and that's all I have tested on and will be able to support. In the past I also ran this with Pulse Audio, and it worked, although I had to manually configure a default capture device. PipeWire seems to do a much better job of "noticing" things plugged into line-in or mic-in and temporarily making them the default. You can, of course, use other programs to change the configuration. Under Linux, the capture devices will have their own volume level.
+
+You will need to know the "Friendly Name" of the device, which goes into the configuration file as the `CaptureDeviceName` in the `[linux]` section. The config also allows you to specify a `OpenALContextDeviceName`, but normally you will leave this blank to use the `OpenAL Soft` default. Run MHH with the `--devices` command. You will see output similar to this:
+
+```
+OpenAL Device Information
+---------------------------------------------------------------
+
+
+Context devices:
+  OpenAL Soft
+
+
+Default context device:
+  OpenAL Soft
+  Using: "OpenAL Soft"
+
+
+Playback devices:
+  TU104 HD Audio Controller Digital Stereo (HDMI 2)
+
+
+Capture devices:
+  Starship/Matisse HD Audio Controller Analog Stereo
+  Monitor of TU104 HD Audio Controller Digital Stereo (HDMI 2)
+
+
+Default  devices:
+  Playback: TU104 HD Audio Controller Digital Stereo (HDMI 2)
+  Capture: Starship/Matisse HD Audio Controller Analog Stereo
+---------------------------------------------------------------
+```
+
+In this case, I have an audio source connected to the motherboard's line-in jack, so PipeWire made the motherboard the default capture device, named `Starship/Matisse HD Audio Controller Analog Stereo`. Since that is the default, nothing has to be specified in the config file. But notice the HDMI audio source is also listed under "Capture Devices." If I had a source plugged into line-in but wanted to use HDMI, I'd have to set it in the config file:
+
+> The device name must match _exactly_ or it will not be found.
+
+```
+[linux]
+LoopbackApi=OpenALSoft
+OpenALContextDeviceName=
+CaptureDeviceName=Monitor of TU104 HD Audio Controller Digital Stereo (HDMI 2)
 ```
 
 
