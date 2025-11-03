@@ -72,7 +72,7 @@ Several settings in `mhh.conf` control logging. The location of the log file is 
 
 The level is controlled by the `LogLevel` setting and is `Warning` by default. Any value from the Levels section above can be used.
 
-Which categories actually produce log entries is controlled by the `LogCategories` setting. This is a comma-separated list. The default is to showMonkey Hi Hat errors as well as OpenGL errors logged by _Eyecandy_ so the default setting is `LogCategories=MHH, Eyecandy.OpenGL`. (Even though Monkey Hi Hat also contains a lot of OpenGL code, the OpenGL error-logging facility is "wired up" inside _Eyecandy_ before MHH is even initialized.)
+Which categories actually produce log entries is controlled by the `LogCategories` setting. This is a comma-separated list. The default is to showMonkey Hi Hat errors as well as OpenGL errors logged by _Eyecandy_ so the default setting is `LogCategories=MHH, Eyecandy.OpenGL`. Even though Monkey Hi Hat also contains a lot of OpenGL code, the OpenGL error-logging facility is "wired up" inside _Eyecandy_ before MHH is even initialized. 
 
 Because the filter tests the beginning of category names, partial matches work. For example, to troubleshoot the audio capture capabilities of the _Eyecandy_ library, you could specify `LogCategories=Eyecandy.AudioCapture` and you'd see output from all of these related features:
 
@@ -83,3 +83,5 @@ Because the filter tests the beginning of category names, partial matches work. 
   * AudioCaptureWASAPI
 
 Other _Eyecandy_ output such as `EyeCandy.AudioTexture` would remain suppressed.
+
+Because OpenGL errors often happen on every frame (ie. 60 times per second) the log file can quickly become gigantic when there is a problem. To address this, _Eyecandy_ is able to throttle repeated errors to keep the logs manageable (and readable). Upon program exit, it will also dump a total count of each throttled error.
