@@ -12,9 +12,10 @@ If you're interested in the technical underpinnings, there is some information i
 
 ## Running for the First Time
 
-The _Commands and Keys_ documentation shows you all of the command-line options, but that can be overwhelming at first. Here's a quick step-by-step for Windows users (as of v4.3.1 Linux is no longer supported). This assumes you are also using the visualizer and FX content from Volt's Laboratory, which the installer will automatically download and configure.
+The _Commands and Keys_ documentation shows you all of the command-line options, but that can be overwhelming at first. Here's a quick step-by-step. This assumes you are also using the visualizer and FX content from Volt's Laboratory, which the installer will automatically download and configure.
 
-* Launch the program with the _Monkey Hi Hat_ icon from your Start Menu or Desktop
+* Windows: Launch the program with the _Monkey Hi Hat_ icon from your Start Menu or Desktop
+* Linux: Run the `mhh` program in the app directory under your home directory (ie. `cd ~/mhh; ./mhh`)
 * You should see a spinning swirly-ball thing -- this is the "idle" shader built into the program:
 
 ![image](https://github.com/MV10/monkey-hi-hat/assets/794270/780ab053-8ee3-432c-b2e0-9d8f5322627a)
@@ -23,13 +24,21 @@ If your program is running full-screen, press the <kbd>Spacebar</kbd> to switch 
 
 With the idle shader still running:
 
+#### Windows
 * Launch a console window with the _Monkey Hi Hat Console_ icon from your Start Menu or Desktop
 * The console window automatically shows the command-line help; view this any time by running `mhh --help`
 * Execute the command `mhh --load warp_speed` ... you should see a "flying through space" visualizer start
 * Try applying an effect, execute the command `mhh --load warp_speed rainbow_borders` for a more colorful version
 * Finally, start some music and try the playlist command: `mhh --playlist variety`
 
-If any of these fail to load, check the console window for error messages. 
+#### Linux
+* Open a terminal window and change to the app directory: `cd ~/mhh`
+* To view help at any time, enter the command `./mhh --help`
+* Execute the command `./mhh --load warp_speed` ... you should see a "flying through space" visualizer start
+* Try applying an effect, execute the command `./mhh --load warp_speed rainbow_borders` for a more colorful version
+* Finally, start some music and try the playlist command: `./mhh --playlist variety`
+
+If any of these fail to load, check the console window for error messages, or view the `mhh.log` file in the app directory.
 
 If you have problems, please open an [issue](https://github.com/MV10/monkey-hi-hat/issues) and ask for help.
 
