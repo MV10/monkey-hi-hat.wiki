@@ -38,6 +38,14 @@ CaptureDeviceName=Microphone (Realtek(R) Audio)
 ```
 
 
+## Streaming Images
+Spout and NDI are two popular formats for sharing image data between applications. Spout is Windows-only and runs on the local PC, whereas NDI is cross-platform, it can run over networks, dedicated hardware is available, it can integrate with professional-grade mixing and broadcast systems, and so on.
+
+You can only use one of the streaming systems at a time. You can send or receive, but not both. Sending is as easy as turning it on. Receiving will require writing custom shaders to use the received images.
+
+OSI another popular cross-platform format which is similar to NDI. We are evaluating adding support.
+
+
 ## Spout Support
 Spout output to other applications on the same PC is easy to enable. The Spout name is always _Monkey Hi Hat_. Simply change the `SpoutSender` setting in your configuration file to true:
 
