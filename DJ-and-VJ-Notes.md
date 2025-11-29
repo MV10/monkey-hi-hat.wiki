@@ -70,7 +70,6 @@ Default  devices:
   Playback: TU104 HD Audio Controller Digital Stereo (HDMI 2)
   Capture: Starship/Matisse HD Audio Controller Analog Stereo
 
-
 ---------------------------------------------------------------
 
 Currently running media player services:
