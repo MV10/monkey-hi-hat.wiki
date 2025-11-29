@@ -48,4 +48,4 @@ I won't pay much attention to problems with Intel GPUs, particularly laptop-leve
 
 On the other hand, my "living room" mini-PC, which is mainly where we use this program, has no problem running most of these at full 2K (which my amplifier then upscales to 4K). That machine is a Minisforum UM790 Pro, which has an excellent AMD Radeon 780M laptop-class GPU.
 
-In short, NVIDIA and AMD GPUs are strongly recommended. If you're having problems, please update your GPU driver before submitting a bug report, especially if the problem is specific to one or a few of the visualizers.
+In short, NVIDIA and AMD GPUs are strongly recommended. If you're having problems, please update your GPU driver before submitting a bug report, especially if the problem is specific to one or a few of the visualizers. For Linux users with NVIDIA GPUs, I found it was necessary to switch to X11 due to driver texture bugs using Wayland.
