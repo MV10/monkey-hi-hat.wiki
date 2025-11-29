@@ -69,6 +69,14 @@ Capture devices:
 Default  devices:
   Playback: TU104 HD Audio Controller Digital Stereo (HDMI 2)
   Capture: Starship/Matisse HD Audio Controller Analog Stereo
+
+
+---------------------------------------------------------------
+
+Currently running media player services:
+  spotify (Playing: Some Shit About Love / 10 Lives / Saliva)
+  brave.instance2343 (Stopped)
+
 ---------------------------------------------------------------
 ```
 
