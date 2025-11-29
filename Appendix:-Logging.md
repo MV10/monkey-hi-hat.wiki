@@ -59,6 +59,7 @@ A log "category" identifies where a logged message comes from. Monkey Hi Hat out
   * TextRenderer
   * VideoMediaProcessor
   * CacheLRU
+  * IOSInterop
   * RenderingHelper
   * GLResourceManager
   * VertexIntegerArray
